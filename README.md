@@ -1,3 +1,6 @@
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ﻿# ⚔️ PatentWarrior: Elite Intelligence & IP Engineering Hub
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
